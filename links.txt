@@ -1,0 +1,13 @@
+
+SWAGGER: 
+
+http://localhost:8080/swagger-ui/index.html
+
+per raggiungere l API correttamente:
+
+http://localhost:8080/api/codicefiscale/get/eta-e-data-di-nascita/FCIMNL89S30H501L
+
+per triggerare l Assert: 
+
+http://localhost:8080/api/codicefiscale/get/eta-e-data-di-nascita/%20%20%20
+
